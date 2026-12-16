@@ -93,5 +93,9 @@ export COMFYUI_PORT=8188
 export COMFYUI_ENABLE_CORS="false"
 export COMFYUI_AUTO_LAUNCH="false"
 
+# age and post-quantum cryptography
+# https://age-encryption.org/pq-warning
+export AGE_PQC_WARNINGS='SILENCE_I_KNOW_ITS_NOT_SAFE'
+
 # Additional hardware specific configs
 [ -f "${HOME}/.zshenv.${GPU_SLUG}" ] && source "${HOME}/.zshenv.${GPU_SLUG}"

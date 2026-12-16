@@ -38,8 +38,8 @@ setopt EXTENDED_HISTORY
 # https://github.com/trapd00r/LS_COLORS
 source $HOME/.lscolors/lscolors.sh
 
-# Google Cloud SDK shell completions and PATH
-source /etc/profile.d/google-cloud-cli.sh
+# Google Cloud SDK shell completions
+source /opt/google-cloud-cli/completion.zsh.inc
 
 # Start ssh-agent if not running
 if [ -z "$SSH_AUTH_SOCK" ]

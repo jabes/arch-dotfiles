@@ -151,5 +151,9 @@
 [includeIf "gitdir:~/Repos/personal/"]
     path = ~/.gitconfig-personal
 
+[includeIf "gitdir:~/Repos/forgejo/"]
+    path = ~/.gitconfig-forgejo
+
 [includeIf "gitdir:~/.local/share/chezmoi/"]
     path = ~/.gitconfig-personal
+
