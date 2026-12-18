@@ -1,0 +1,12 @@
+[misc]
+pre_sudo = true
+assume_yes = true
+ask_retry = false
+cleanup = true
+
+disable = [
+  "self_update",
+  "clam_av_db",
+  "gcloud",
+  "pre_commit_gc",
+]
